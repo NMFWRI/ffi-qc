@@ -1,0 +1,11 @@
+
+venv/
+test/
+.idea/
+config/
+data/*
+gui/
+images/
+pages/
+parser/__pycache__
+qc/__pycache__
